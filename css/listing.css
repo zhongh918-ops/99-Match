@@ -87,9 +87,10 @@
 .cl-photo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 14%;
+  object-fit: contain;
+  object-position: center;
   display: block;
+  background: #e8ebe3;
 }
 .cl-bookmark {
   position: absolute;

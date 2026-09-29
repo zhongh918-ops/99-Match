@@ -34,16 +34,16 @@
   } catch (e) {}
 })();
 </script>
-<script src="js/public-base.js?v=kind1"></script>
-<link rel="stylesheet" href="css/tokens.css?v=kind1">
-<link rel="stylesheet" href="css/shell.css?v=kind1">
-<link rel="stylesheet" href="css/work-home.css?v=kind1">
-<link rel="stylesheet" href="css/product.css?v=lang1">
+<script src="js/public-base.js?v=fullvis1"></script>
+<link rel="stylesheet" href="css/tokens.css?v=fullvis1">
+<link rel="stylesheet" href="css/shell.css?v=fullvis1">
+<link rel="stylesheet" href="css/work-home.css?v=fullvis1">
+<link rel="stylesheet" href="css/product.css?v=fullvis1">
 <link rel="stylesheet" href="css/trends.css?v=evimg2">
 <link rel="stylesheet" href="css/tags.css">
 <link rel="stylesheet" href="css/scoring.css?v=custom3">
-<link rel="stylesheet" href="css/listing.css?v=fullimg1">
-<link rel="stylesheet" href="css/candidate.css?v=rail2">
+<link rel="stylesheet" href="css/listing.css?v=fullvis1">
+<link rel="stylesheet" href="css/candidate.css?v=fullvis1">
 <link rel="stylesheet" href="css/campaign.css?v=fullimg1">
 <link rel="stylesheet" href="css/legacy.css">
 </head>
@@ -3253,12 +3253,70 @@ function parseDay(str) {
   return isNaN(d.getTime()) ? null : d;
 }
 
+function formatIsoDay(d) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return y + '-' + m + '-' + day;
+}
+
+function addDaysIso(iso, delta) {
+  const d = parseDay(iso);
+  if (!d) return iso;
+  d.setDate(d.getDate() + delta);
+  return formatIsoDay(d);
+}
+
+function eachDayEnding(endIso, count) {
+  const n = Math.max(1, Number(count) || 1);
+  const days = [];
+  for (let i = n - 1; i >= 0; i--) days.push(addDaysIso(endIso, -i));
+  return days;
+}
+
+function evidenceDates(record) {
+  return ((record && record.evidence) || [])
+    .map(e => String(e.date || '').slice(0, 10))
+    .filter(s => /^\d{4}-\d{2}-\d{2}$/.test(s))
+    .sort();
+}
+
+function dailyIndexValues(record) {
+  return (Array.isArray(record && record.dailyIndex) ? record.dailyIndex : [])
+    .map(Number)
+    .filter(Number.isFinite);
+}
+
+function trendAsOfIso(record) {
+  const dates = evidenceDates(record);
+  if (dates.length) return dates[dates.length - 1];
+  return snapshotToday();
+}
+
+function trendWindowDays() {
+  return { '24h': 1, '7d': 7, '30d': 30, all: 4000 }[state.trendWindow || '7d'] || 7;
+}
+
+function chartDayCount(record, asOf) {
+  const key = state.trendWindow || '7d';
+  if (key === '24h') return 1;
+  if (key === '7d') return 7;
+  if (key === '30d') return 30;
+  const dates = evidenceDates(record);
+  const idxLen = dailyIndexValues(record).length;
+  const start = dates[0] || addDaysIso(asOf, -(Math.max(idxLen, 7) - 1));
+  const startD = parseDay(start);
+  const endD = parseDay(asOf);
+  if (!startD || !endD) return 7;
+  return Math.max(1, Math.min(30, Math.round((endD - startD) / 86400000) + 1));
+}
+
 function evidenceFiltered(record) {
   const list = (record && record.evidence) || [];
   const windowKey = state.trendWindow || '7d';
   const platform = state.trendPlatform || 'all';
-  const days = { '24h': 1, '7d': 7, '30d': 30, all: 4000 }[windowKey] || 7;
-  const today = parseDay(snapshotToday());
+  const days = trendWindowDays();
+  const today = parseDay(trendAsOfIso(record));
   return list.filter(e => {
     if (platform !== 'all' && platformBucket(e.platform) !== platform) return false;
     if (windowKey === 'all' || !today) return true;
@@ -3340,34 +3398,43 @@ function runTrendSearch(raw) {
 }
 
 function trendChartSvg(record, attention) {
-  const today = parseDay(snapshotToday());
-  if (!today || attention == null) {
+  const asOf = trendAsOfIso(record);
+  if (!parseDay(asOf)) {
     return `<div class="ts-state"><p>${escHtml(t('ts.noSeries'))}</p></div>`;
   }
-  const days = [];
-  for (let i = 6; i >= 0; i--) {
-    const d = new Date(today);
-    d.setDate(d.getDate() - i);
-    days.push(d.toISOString().slice(0, 10));
-  }
+  const days = eachDayEnding(asOf, chartDayCount(record, asOf));
   const ev = evidenceFiltered(record);
   const byDay = {};
-  ev.forEach(e => { if (e.date) byDay[e.date] = (byDay[e.date] || 0) + 1; });
+  ev.forEach(e => {
+    const day = String(e.date || '').slice(0, 10);
+    if (day) byDay[day] = (byDay[day] || 0) + 1;
+  });
+  const idx = dailyIndexValues(record);
+  const indexByDay = {};
+  if (idx.length) {
+    eachDayEnding(asOf, idx.length).forEach((day, i) => { indexByDay[day] = idx[i]; });
+  }
   const W = 560, H = 140, padL = 28, padR = 12, padT = 12, padB = 24;
   const innerW = W - padL - padR, innerH = H - padT - padB;
   const pts = days.map((day, i) => {
-    const has = byDay[day] > 0;
+    const hasEv = byDay[day] > 0;
+    const indexed = Number.isFinite(indexByDay[day]) ? indexByDay[day] : null;
+    const yVal = indexed != null ? indexed : (hasEv && attention != null ? attention : null);
     const x = padL + (days.length === 1 ? innerW / 2 : i * innerW / (days.length - 1));
-    const y = padT + innerH * (1 - attention / 100);
-    return { day, x, y, has };
+    const y = yVal == null ? null : padT + innerH * (1 - Math.max(0, Math.min(100, yVal)) / 100);
+    return { day, x, y, hasEv, yVal };
   });
-  const observed = pts.filter(p => p.has);
+  const observed = pts.filter(p => p.y != null);
+  const labelEvery = days.length > 10 ? Math.ceil(days.length / 7) : 1;
   const labels = [0, 25, 50, 75, 100].map(v => {
     const y = padT + innerH * (1 - v / 100);
     return `<line class="grid" x1="${padL}" x2="${W - padR}" y1="${y}" y2="${y}"/><text class="axis" x="0" y="${y + 4}">${v}</text>`;
   }).join('');
-  const xLabels = pts.map(p => `<text class="axis" x="${p.x}" y="${H - 6}" text-anchor="middle">${formatShortDate(p.day)}</text>`).join('');
-  const dots = observed.map(p => `<circle class="dot" cx="${p.x}" cy="${p.y}" r="4"/>`).join('');
+  const xLabels = pts.map((p, i) => {
+    if (i !== pts.length - 1 && i % labelEvery !== 0) return '';
+    return `<text class="axis" x="${p.x}" y="${H - 6}" text-anchor="middle">${formatShortDate(p.day)}</text>`;
+  }).join('');
+  const dots = observed.map(p => `<circle class="dot" cx="${p.x}" cy="${p.y}" r="${p.hasEv ? 4 : 3}"/>`).join('');
   const line = observed.length > 1
     ? `<polyline class="line" points="${observed.map(p => `${p.x},${p.y}`).join(' ')}"/>`
     : '';

@@ -42,11 +42,18 @@
       var s = Math.min(1, (w - 16) / 1464, (h - 16) / 952);
       if (!(s > 0 && isFinite(s))) s = 1;
       document.documentElement.style.setProperty("--app-fit", String(s));
-      var nodes = document.querySelectorAll(".app-window, .work-splash-window");
+      var nodes = document.querySelectorAll(".app-window");
+      var zoomOk = typeof document.documentElement.style.zoom === "string";
       for (var i = 0; i < nodes.length; i++) {
-        nodes[i].style.zoom = String(s);
-        nodes[i].style.transform = "none";
         nodes[i].style.margin = "0";
+        if (zoomOk) {
+          nodes[i].style.zoom = String(s);
+          nodes[i].style.transform = "none";
+        } else {
+          nodes[i].style.zoom = "";
+          nodes[i].style.transform = s === 1 ? "none" : "scale(" + s + ")";
+          nodes[i].style.transformOrigin = "top center";
+        }
       }
     } catch (e) {}
   }
