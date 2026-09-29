@@ -55,8 +55,8 @@ PY
     fi
     git commit -m "Update live tunnel URL"
     git push origin main
-    curl -fsS "https://purge.jsdelivr.net/gh/zhongh918-ops/starfit-ai@main/live-url.json" >/dev/null || true
-    curl -fsS "https://purge.jsdelivr.net/gh/zhongh918-ops/starfit-ai@main/live.html" >/dev/null || true
+    curl -fsS "https://purge.jsdelivr.net/gh/zhongh918-ops/99-Match@main/live-url.json" >/dev/null || true
+    curl -fsS "https://purge.jsdelivr.net/gh/zhongh918-ops/99-Match@main/live.html" >/dev/null || true
   ' || true
 }
 

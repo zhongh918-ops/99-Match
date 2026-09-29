@@ -1,11 +1,11 @@
-/* GitHub Pages lives at /starfit-ai/; jsDelivr at /gh/org/repo@version/; local app.py lives at /. */
+/* GitHub Pages lives at /99-Match/; jsDelivr at /gh/org/repo@version/; local app.py lives at /. */
 (function (global) {
   var host = location.hostname || "";
   var path = location.pathname || "";
   var gh = /github\.io$/.test(host);
   var jsd = /jsdelivr\.net$/.test(host);
   var jsdMatch = path.match(/^\/gh\/([^/]+\/[^/@]+)@([^/]+)/);
-  var root = gh ? "/starfit-ai" : (jsd && jsdMatch ? "/gh/" + jsdMatch[1] + "@" + jsdMatch[2] : "");
+  var root = gh ? "/99-Match" : (jsd && jsdMatch ? "/gh/" + jsdMatch[1] + "@" + jsdMatch[2] : "");
   var href = root ? root + "/" : "/";
   if (!document.querySelector("base")) {
     var el = document.createElement("base");

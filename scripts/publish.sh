@@ -24,7 +24,7 @@ cd "$ROOT"
   fi
   git commit -m "Update TrendRadar snapshot $(date "+%Y-%m-%d %H:%M")"
   git push origin main
-  curl -fsS "https://purge.jsdelivr.net/gh/zhongh918-ops/starfit-ai@main/index.html" || true
-  curl -fsS "https://purge.jsdelivr.net/gh/zhongh918-ops/starfit-ai@main/data/state.json" || true
+  curl -fsS "https://purge.jsdelivr.net/gh/zhongh918-ops/99-Match@main/index.html" || true
+  curl -fsS "https://purge.jsdelivr.net/gh/zhongh918-ops/99-Match@main/data/state.json" || true
   echo "published"
 '
