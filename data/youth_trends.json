@@ -1,41 +1,41 @@
 {
   "运动": {
     "tag": "运动",
-    "mention_count": 248,
-    "today_count": 6,
-    "heat": 0.19,
+    "mention_count": 1081,
+    "today_count": 0,
+    "heat": 0.094,
     "verdict": "keep",
     "note": "热榜持续出现赛事、健身、运动员形象；18–28 人群对运动生活方式接受度高。",
     "evidence": [
       {
-        "date": "2026-09-19",
-        "title": "涉乒乓球跳水领域恶意拉踩、公然侮辱等，5起网暴运动员案例公布",
-        "platform": "thepaper",
-        "rank": 2
+        "date": "2026-09-09",
+        "title": "皇马2:1击败国米",
+        "platform": "douyin",
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "为压缩成本安排运动员住邮轮、集装箱房等，亚奥理事会回应住宿条件争议",
-        "platform": "thepaper",
-        "rank": 3
+        "date": "2026-09-10",
+        "title": "回顾郑钦文美网之路",
+        "platform": "bilibili-hot-search",
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "如何看待名古屋亚运会开幕式被吐槽诡异、审美丑？此前东京奥运会也遭吐槽，为何日式审美总给人感觉很阴冷？",
-        "platform": "zhihu",
-        "rank": 7
+        "date": "2026-09-10",
+        "title": "中国女篮不敌法国无缘世界杯四强",
+        "platform": "douyin",
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "体坛联播｜C罗入选新一期国家队，切尔西半场崩盘三球败北",
-        "platform": "thepaper",
-        "rank": 15
-      },
-      {
-        "date": "2026-09-19",
-        "title": "中国篮球国家队回应“男篮负日本”",
+        "date": "2026-09-14",
+        "title": "中国足球小将西班牙捧杯",
         "platform": "toutiao",
-        "rank": 25
+        "rank": 1
+      },
+      {
+        "date": "2026-09-24",
+        "title": "怎么看 DeepSeek 的梁文锋署名的 Agent 训练论文 DSec？",
+        "platform": "zhihu",
+        "rank": 1
       }
     ],
     "sources": [
@@ -44,22 +44,28 @@
   },
   "户外": {
     "tag": "户外",
-    "mention_count": 52,
-    "today_count": 1,
-    "heat": 0.036,
+    "mention_count": 192,
+    "today_count": 0,
+    "heat": 0.017,
     "verdict": "caution",
     "note": "有旅行/露营正向内容，但徒步遇险等负面新闻会拉高风险，适合轻户外而非硬核探险。",
     "evidence": [
       {
-        "date": "2026-09-19",
-        "title": "博主户外拍武侠剑术视频出圈",
-        "platform": "baidu",
-        "rank": 23
-      },
-      {
         "date": "2026-09-11",
         "title": "川西的秋天美得没轻没重",
         "platform": "douyin",
+        "rank": 1
+      },
+      {
+        "date": "2026-10-09",
+        "title": "假期床车旅行爆火：三口6天仅花1600",
+        "platform": "baidu",
+        "rank": 1
+      },
+      {
+        "date": "2026-12-06",
+        "title": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿 300 美元旅行抵用金，这合理吗？当事人该如何维权？",
+        "platform": "zhihu",
         "rank": 1
       },
       {
@@ -73,12 +79,6 @@
         "title": "4次考公失败后花2万2旅行6国",
         "platform": "baidu",
         "rank": 2
-      },
-      {
-        "date": "2025-12-22",
-        "title": "23岁硕士川西徒步因高反去世",
-        "platform": "toutiao",
-        "rank": 5
       }
     ],
     "sources": [
@@ -87,41 +87,41 @@
   },
   "健康": {
     "tag": "健康",
-    "mention_count": 86,
-    "today_count": 4,
-    "heat": 0.097,
+    "mention_count": 288,
+    "today_count": 0,
+    "heat": 0.025,
     "verdict": "add",
     "note": "养生、成分党、神药打假同时在榜，年轻人要“健康感”但反伪科学。",
     "evidence": [
       {
-        "date": "2026-09-19",
-        "title": "松岛辉空说亚运会日本男乒「只发挥 50%-60% 也有机会击败中国队」对此你怎么看？",
+        "date": "2026-09-22",
+        "title": "网友呼吁归还配料表中的白砂糖，它为啥重回白月光？食品饮料为何用果葡糖浆替代白砂糖？前者会影响健康吗？",
         "platform": "zhihu",
-        "rank": 14
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "亚运会餐食 减肥都吃得比这多",
+        "date": "2026-10-05",
+        "title": "专访亚运国足主帅：这一代中国球员很有机会打进世界杯",
+        "platform": "thepaper",
+        "rank": 1
+      },
+      {
+        "date": "2026-10-17",
+        "title": "防癌神药出厂价不到1块钱",
         "platform": "baidu",
-        "rank": 19
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "长期频繁喝奶茶有何健康风险",
-        "platform": "toutiao",
-        "rank": 23
+        "date": "2026-10-18",
+        "title": "有人说常光顾的一家店老板如果突然开始搭话，就再也不想去了，为啥会有这种心理？你有同感吗？",
+        "platform": "zhihu",
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "晚上11点是睡眠分水岭",
-        "platform": "weibo",
-        "rank": 28
-      },
-      {
-        "date": "2025-12-22",
-        "title": "抗癌药平替有效成分为0",
-        "platform": "weibo",
-        "rank": 2
+        "date": "2026-10-19",
+        "title": "司美格鲁肽在美遭批量起诉，因患者用后患上可致盲的眼病，这真是 GLP-1 导致的吗？此类药物还有哪些风险？",
+        "platform": "zhihu",
+        "rank": 1
       }
     ],
     "sources": [
@@ -130,41 +130,41 @@
   },
   "科技": {
     "tag": "科技",
-    "mention_count": 938,
-    "today_count": 40,
-    "heat": 1.0,
+    "mention_count": 4019,
+    "today_count": 0,
+    "heat": 0.35,
     "verdict": "keep",
     "note": "全平台最强信号（AI/折叠屏/智能硬件），科技感 TAG 有明确热度依据。",
     "evidence": [
       {
-        "date": "2026-09-19",
-        "title": "88小时抵一个人思考4000年！OpenAI核心研究员：除了自我进化，更可怕的是AI正学会“隐藏自己”",
+        "date": "2025-12-21",
+        "title": "高盛2026年全球股市展望：更广泛的牛市，更宽泛的AI受益者",
         "platform": "wallstreetcn-hot",
-        "rank": 2
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "AI剧迎严审,官方力挺真人剧",
-        "platform": "tieba",
-        "rank": 2
-      },
-      {
-        "date": "2026-09-19",
-        "title": "URKL机器人格斗开打",
-        "platform": "bilibili-hot-search",
-        "rank": 2
-      },
-      {
-        "date": "2026-09-19",
-        "title": "日本央行行长：不排除连续加息选项，要先发制人地遏制通胀，中东、AI、汇率是关键变量",
+        "date": "2025-12-21",
+        "title": "摩尔线程重磅发布：新一代GPU架构“花港”能效提升10倍，系列芯片明年量产上市，推出AI算力笔记本",
         "platform": "wallstreetcn-hot",
-        "rank": 3
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "美媒：美军误信AI假情报，险些对中国船只采取行动",
-        "platform": "ifeng",
-        "rank": 4
+        "date": "2025-12-21",
+        "title": "火线解析智谱AI招股书：年营收3亿增速130%，“中国版OpenAI”率先冲刺全球大模型第一股",
+        "platform": "wallstreetcn-hot",
+        "rank": 1
+      },
+      {
+        "date": "2025-12-21",
+        "title": "付鹏：决定2026全球资产涨跌的关键—AI“高速路”上，真有车跑吗? | Alpha峰会",
+        "platform": "wallstreetcn-hot",
+        "rank": 1
+      },
+      {
+        "date": "2025-12-24",
+        "title": "科技股助标普收创新高，金银铜再新高，人民币强势逼近7.0，GDP强劲打击美债",
+        "platform": "wallstreetcn-hot",
+        "rank": 1
       }
     ],
     "sources": [
@@ -173,24 +173,12 @@
   },
   "情绪价值": {
     "tag": "情绪价值",
-    "mention_count": 52,
-    "today_count": 2,
-    "heat": 0.052,
+    "mention_count": 207,
+    "today_count": 0,
+    "heat": 0.018,
     "verdict": "add",
     "note": "治愈、松弛讨论在知乎/抖音出现，即饮与耳机场景可打陪伴。",
     "evidence": [
-      {
-        "date": "2026-09-19",
-        "title": "“三巫日”来袭 原油供应传闻拖累市场情绪 | 今夜看点",
-        "platform": "cls-hot",
-        "rank": 8
-      },
-      {
-        "date": "2026-09-19",
-        "title": "AI成为年轻职场人的“情绪搭子”",
-        "platform": "baidu",
-        "rank": 17
-      },
       {
         "date": "2025-12-24",
         "title": "马上测·回顾2025：两位“较真”记者，这一年测评的快乐、震惊和成就",
@@ -198,16 +186,28 @@
         "rank": 1
       },
       {
-        "date": "2026-09-11",
-        "title": "能源价格重新“点火” 美国8月PPI略超预期 加剧市场焦虑情绪",
-        "platform": "cls-hot",
-        "rank": 2
+        "date": "2026-09-21",
+        "title": "国庆国旗氛围已上线",
+        "platform": "douyin",
+        "rank": 1
       },
       {
-        "date": "2025-12-25",
-        "title": "现在，欧洲情绪很不稳定",
-        "platform": "ifeng",
-        "rank": 4
+        "date": "2026-10-01",
+        "title": "国庆节快乐",
+        "platform": "douyin",
+        "rank": 1
+      },
+      {
+        "date": "2026-10-02",
+        "title": "章鱼哥 快乐去哪了",
+        "platform": "bilibili-hot-search",
+        "rank": 1
+      },
+      {
+        "date": "2026-10-22",
+        "title": "如何看待乘客错过高铁检票后情绪崩溃跪求工作人员，12306 回应无论是否发车不会例外放行？",
+        "platform": "zhihu",
+        "rank": 1
       }
     ],
     "sources": [
@@ -216,30 +216,12 @@
   },
   "便利": {
     "tag": "便利",
-    "mention_count": 37,
-    "today_count": 3,
-    "heat": 0.063,
+    "mention_count": 181,
+    "today_count": 0,
+    "heat": 0.016,
     "verdict": "add",
     "note": "外卖/预制菜/即时零售讨论多，即饮咖啡的便利是刚需。",
     "evidence": [
-      {
-        "date": "2026-09-19",
-        "title": "如何评价 31 岁博士辞医院工作去送外卖、做驻唱？现代社会如何看待人选择生活方式的自由，探索生活的可能性？",
-        "platform": "zhihu",
-        "rank": 4
-      },
-      {
-        "date": "2026-09-19",
-        "title": "伊朗总统将赴纽约参会！巴勒斯坦总统遭美国拒签，只能通过预制录像发言",
-        "platform": "wallstreetcn-hot",
-        "rank": 8
-      },
-      {
-        "date": "2026-09-19",
-        "title": "把胆子肥嘟嘟做成外卖游戏",
-        "platform": "bilibili-hot-search",
-        "rank": 25
-      },
       {
         "date": "2026-09-15",
         "title": "搜打撤?大学城猎手偷光外卖",
@@ -247,10 +229,28 @@
         "rank": 1
       },
       {
-        "date": "2025-12-26",
-        "title": "贾国龙预制菜风波后发声，称靠吃安眠药入睡，如果能重来坚决不硬刚，如何看待西贝未来的发展？",
+        "date": "2026-10-03",
+        "title": "原来出餐快也不一定就是预制菜",
+        "platform": "weibo",
+        "rank": 1
+      },
+      {
+        "date": "2026-10-09",
+        "title": "711 便利店关闭印度全部门店，背后的原因是什么？",
         "platform": "zhihu",
-        "rank": 2
+        "rank": 1
+      },
+      {
+        "date": "2026-10-26",
+        "title": "防范“赎回潮”再现 央行设立债市非银大额赎回互换便利 打破赎回到被动抛售的负面循环",
+        "platform": "cls-hot",
+        "rank": 1
+      },
+      {
+        "date": "2026-11-02",
+        "title": "央行明日开展证券、基金、保险公司互换便利操作，申报额度超1000亿元、远超前两次",
+        "platform": "wallstreetcn-hot",
+        "rank": 1
       }
     ],
     "sources": [
@@ -259,41 +259,41 @@
   },
   "时尚": {
     "tag": "时尚",
-    "mention_count": 55,
-    "today_count": 2,
-    "heat": 0.053,
+    "mention_count": 227,
+    "today_count": 0,
+    "heat": 0.02,
     "verdict": "optional",
     "note": "造型、美妆热搜集中在明星红毯，适合时尚向代言人加分。",
     "evidence": [
       {
-        "date": "2026-09-19",
-        "title": "海外时尚品牌透明牛仔裤1350美元",
-        "platform": "baidu",
-        "rank": 24
+        "date": "2026-10-13",
+        "title": "完美穿搭不浪费",
+        "platform": "douyin",
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "彩色系早秋穿搭教程",
+        "date": "2026-10-19",
+        "title": "挑战百分百回头率看秀穿搭",
         "platform": "douyin",
-        "rank": 29
+        "rank": 1
+      },
+      {
+        "date": "2026-10-16",
+        "title": "古早感美式复古秋冬穿搭",
+        "platform": "douyin",
+        "rank": 2
+      },
+      {
+        "date": "2026-11-04",
+        "title": "男生秋冬简约穿搭攻略",
+        "platform": "douyin",
+        "rank": 2
       },
       {
         "date": "2026-09-11",
         "title": "速来领取可可系穿搭说明书",
         "platform": "douyin",
         "rank": 4
-      },
-      {
-        "date": "2025-12-21",
-        "title": "普京又“催生”：生育子女应成为一种潮流",
-        "platform": "ifeng",
-        "rank": 5
-      },
-      {
-        "date": "2026-09-13",
-        "title": "微胖女生入秋的第一件藏肉穿搭",
-        "platform": "douyin",
-        "rank": 8
       }
     ],
     "sources": [
@@ -302,29 +302,29 @@
   },
   "体验": {
     "tag": "体验",
-    "mention_count": 66,
-    "today_count": 3,
-    "heat": 0.073,
+    "mention_count": 228,
+    "today_count": 0,
+    "heat": 0.02,
     "verdict": "add",
     "note": "沉浸式、市集、线下体验有内容热度，适合 campaign 落地形态。",
     "evidence": [
       {
-        "date": "2026-09-19",
-        "title": "iPhone 18 Pro 被曝高价版用 QLC 闪存，这会对用户体验带来多大影响？",
+        "date": "2026-10-01",
+        "title": "现在大家都把国庆当纯放假玩，有没有什么「老派」过节体验？",
         "platform": "zhihu",
-        "rank": 20
+        "rank": 1
       },
       {
-        "date": "2026-09-19",
-        "title": "国际市长们体验武汉光谷空轨",
+        "date": "2026-10-05",
+        "title": "贵州晴隆：即日起二十四道拐观景台、展览馆景区免收门票",
+        "platform": "thepaper",
+        "rank": 1
+      },
+      {
+        "date": "2026-11-10",
+        "title": "全球股市集体拉升 原油直线闪崩",
         "platform": "toutiao",
-        "rank": 21
-      },
-      {
-        "date": "2026-09-19",
-        "title": "沉浸式参与亚运开幕式",
-        "platform": "douyin",
-        "rank": 22
+        "rank": 1
       },
       {
         "date": "2026-09-15",
@@ -333,10 +333,10 @@
         "rank": 2
       },
       {
-        "date": "2025-12-22",
-        "title": "老广沉浸式夜生活",
+        "date": "2026-11-05",
+        "title": "苹果新款产品上手体验速览",
         "platform": "bilibili-hot-search",
-        "rank": 3
+        "rank": 2
       }
     ],
     "sources": [
@@ -345,9 +345,9 @@
   },
   "咖啡": {
     "tag": "咖啡",
-    "mention_count": 22,
+    "mention_count": 64,
     "today_count": 0,
-    "heat": 0.008,
+    "heat": 0.006,
     "verdict": "optional",
     "note": "茶饮咖啡因争议曾上热搜，产品需避开高咖啡因焦虑。",
     "evidence": [
@@ -364,22 +364,22 @@
         "rank": 1
       },
       {
-        "date": "2025-12-26",
-        "title": "霸王茶姬 咖啡因",
+        "date": "2026-10-12",
+        "title": "霸王茶姬买一送一",
         "platform": "weibo",
-        "rank": 6
+        "rank": 1
       },
       {
-        "date": "2025-12-26",
-        "title": "美股指开盘涨跌不一，霸王茶姬股价创新低，金属再度狂飙，金银铜齐创新高，沪铜首次站上十万关口",
-        "platform": "wallstreetcn-hot",
-        "rank": 8
+        "date": "2026-10-13",
+        "title": "夫妻点一杯 58 元咖啡只能一人落座，市监局称「一人一座一消费」合理与否不能一刀切判定，如何理解此事？",
+        "platform": "zhihu",
+        "rank": 1
       },
       {
-        "date": "2025-12-26",
-        "title": "咖啡因变毒品,马督公又出暴论",
-        "platform": "tieba",
-        "rank": 9
+        "date": "2026-10-20",
+        "title": "女子每天2杯咖啡打喷嚏震断肋骨",
+        "platform": "weibo",
+        "rank": 1
       }
     ],
     "sources": [
@@ -388,24 +388,12 @@
   },
   "活力": {
     "tag": "活力",
-    "mention_count": 66,
-    "today_count": 2,
-    "heat": 0.057,
+    "mention_count": 257,
+    "today_count": 0,
+    "heat": 0.022,
     "verdict": "optional",
     "note": "青春/燃向内容，适合运动与潮流人设。",
     "evidence": [
-      {
-        "date": "2026-09-19",
-        "title": "一组数据看中国经济活力迸发",
-        "platform": "toutiao",
-        "rank": 3
-      },
-      {
-        "date": "2026-09-19",
-        "title": "王者青春正农高校晚会",
-        "platform": "bilibili-hot-search",
-        "rank": 17
-      },
       {
         "date": "2026-09-11",
         "title": "通胀忧虑重燃，美国股债双杀，存储芯片股普跌，美油飙涨7%破百，黄金重挫逼近4300",
@@ -413,16 +401,28 @@
         "rank": 1
       },
       {
-        "date": "2026-09-09",
-        "title": "8 月新能源车零售 100.5 万辆，同比下降 10.1%，燃油车零售 54 万辆，同比下降 40%，如何解读？",
-        "platform": "zhihu",
-        "rank": 2
+        "date": "2026-09-24",
+        "title": "意外强劲PMI重燃加息预期，美债遭“血洗”！纳指终结四连涨，美元涨黄金跌",
+        "platform": "wallstreetcn-hot",
+        "rank": 1
       },
       {
-        "date": "2025-12-22",
-        "title": "中国人造太阳燃料取自海水",
-        "platform": "weibo",
-        "rank": 3
+        "date": "2026-09-28",
+        "title": "高盛：别等中期选举，“金发姑娘”行情或提前点燃美股年末行情",
+        "platform": "wallstreetcn-hot",
+        "rank": 1
+      },
+      {
+        "date": "2026-10-03",
+        "title": "新能源车事故维修平均费用达燃油车 1.7 倍，电车「修不起」的根本原因是什么？车主的用车成本该怎么算？",
+        "platform": "zhihu",
+        "rank": 1
+      },
+      {
+        "date": "2026-10-18",
+        "title": "青春风暴!LOUD掀翻VIT夺冠",
+        "platform": "tieba",
+        "rank": 1
       }
     ],
     "sources": [

@@ -12,28 +12,38 @@
         {
           "source": "Demo/Douyin",
           "platform": "Douyin",
-          "date": "2026-09-10",
-          "title": "Morning running challenges drive discussion",
+          "date": "2026-09-29",
+          "rank": 3,
+          "title": "Weekday dawn-run clips stay on the fitness chart",
           "status": "simulated",
           "image": "/assets/trends/evidence-01-running.png"
         },
         {
           "source": "Demo/Weibo",
           "platform": "Weibo",
-          "date": "2026-09-09",
-          "title": "Training routines shift toward everyday consistency",
+          "date": "2026-09-28",
+          "rank": 6,
+          "title": "Training diaries pick up after commute clips",
           "status": "simulated",
           "image": "/assets/trends/evidence-02-training.png"
         },
         {
           "source": "Demo/Bilibili",
           "platform": "Bilibili",
-          "date": "2026-09-08",
-          "title": "Lightweight gear gains attention across fitness content",
+          "date": "2026-09-27",
+          "rank": 9,
+          "title": "Lightweight shoes get long-form form checks",
           "status": "simulated",
           "image": "/assets/trends/evidence-03-footwear.png"
         }
       ],
+      "platformShare": {
+        "Weibo": 32,
+        "Douyin": 24,
+        "Bilibili": 18,
+        "Zhihu": 14,
+        "Other": 12
+      },
       "sources": [
         "Demo fixture trend_demo_2026_09_10"
       ],
@@ -62,30 +72,40 @@
       "note": "Demo snapshot trend_demo_2026_09_10. Simulated relative attention, not live market share.",
       "evidence": [
         {
-          "source": "Demo/Douyin",
-          "platform": "Douyin",
-          "date": "2026-09-10",
-          "title": "Morning running challenges drive discussion",
+          "source": "Demo/Bilibili",
+          "platform": "Bilibili",
+          "date": "2026-09-29",
+          "rank": 5,
+          "title": "Earbud latency tests get a long review thread",
           "status": "simulated",
-          "image": "/assets/trends/evidence-01-running.png"
+          "image": "/assets/trends/evidence-03-footwear.png"
         },
         {
-          "source": "Demo/Weibo",
-          "platform": "Weibo",
-          "date": "2026-09-09",
-          "title": "Training routines shift toward everyday consistency",
+          "source": "Demo/Zhihu",
+          "platform": "Zhihu",
+          "date": "2026-09-28",
+          "rank": 8,
+          "title": "What counts as an everyday wearable, not a spec sheet",
           "status": "simulated",
           "image": "/assets/trends/evidence-02-training.png"
         },
         {
-          "source": "Demo/Bilibili",
-          "platform": "Bilibili",
-          "date": "2026-09-08",
-          "title": "Lightweight gear gains attention across fitness content",
+          "source": "Demo/Douyin",
+          "platform": "Douyin",
+          "date": "2026-09-27",
+          "rank": 11,
+          "title": "Desk-setup clips put compact audio back on the chart",
           "status": "simulated",
-          "image": "/assets/trends/evidence-03-footwear.png"
+          "image": "/assets/trends/evidence-01-running.png"
         }
       ],
+      "platformShare": {
+        "Weibo": 18,
+        "Douyin": 22,
+        "Bilibili": 28,
+        "Zhihu": 21,
+        "Other": 11
+      },
       "sources": [
         "Demo fixture trend_demo_2026_09_10"
       ],
@@ -116,28 +136,38 @@
         {
           "source": "Demo/Douyin",
           "platform": "Douyin",
-          "date": "2026-09-10",
-          "title": "Morning running challenges drive discussion",
-          "status": "simulated",
-          "image": "/assets/trends/evidence-01-running.png"
-        },
-        {
-          "source": "Demo/Weibo",
-          "platform": "Weibo",
-          "date": "2026-09-09",
-          "title": "Training routines shift toward everyday consistency",
+          "date": "2026-09-29",
+          "rank": 8,
+          "title": "After-work training clips hold a steady slot",
           "status": "simulated",
           "image": "/assets/trends/evidence-02-training.png"
         },
         {
-          "source": "Demo/Bilibili",
-          "platform": "Bilibili",
-          "date": "2026-09-08",
-          "title": "Lightweight gear gains attention across fitness content",
+          "source": "Demo/Weibo",
+          "platform": "Weibo",
+          "date": "2026-09-28",
+          "rank": 14,
+          "title": "Commute playlists get tagged as everyday energy",
+          "status": "simulated",
+          "image": "/assets/trends/evidence-01-running.png"
+        },
+        {
+          "source": "Demo/Xiaohongshu",
+          "platform": "Xiaohongshu",
+          "date": "2026-09-27",
+          "rank": 18,
+          "title": "Short recovery breaks show up beside workout posts",
           "status": "simulated",
           "image": "/assets/trends/evidence-03-footwear.png"
         }
       ],
+      "platformShare": {
+        "Weibo": 26,
+        "Douyin": 31,
+        "Bilibili": 15,
+        "Zhihu": 9,
+        "Other": 19
+      },
       "sources": [
         "Demo fixture trend_demo_2026_09_10"
       ],
@@ -166,30 +196,40 @@
       "note": "Demo snapshot trend_demo_2026_09_10. Simulated relative attention, not live market share.",
       "evidence": [
         {
-          "source": "Demo/Douyin",
-          "platform": "Douyin",
-          "date": "2026-09-10",
-          "title": "Morning running challenges drive discussion",
-          "status": "simulated",
-          "image": "/assets/trends/evidence-01-running.png"
-        },
-        {
-          "source": "Demo/Weibo",
-          "platform": "Weibo",
-          "date": "2026-09-09",
-          "title": "Training routines shift toward everyday consistency",
+          "source": "Demo/Zhihu",
+          "platform": "Zhihu",
+          "date": "2026-09-29",
+          "rank": 11,
+          "title": "Sleep and recovery questions outnumber gadget posts",
           "status": "simulated",
           "image": "/assets/trends/evidence-02-training.png"
         },
         {
-          "source": "Demo/Bilibili",
-          "platform": "Bilibili",
-          "date": "2026-09-08",
-          "title": "Lightweight gear gains attention across fitness content",
+          "source": "Demo/Weibo",
+          "platform": "Weibo",
+          "date": "2026-09-28",
+          "rank": 16,
+          "title": "Weekday stretching routines stay on the health list",
+          "status": "simulated",
+          "image": "/assets/trends/evidence-01-running.png"
+        },
+        {
+          "source": "Demo/Xiaohongshu",
+          "platform": "Xiaohongshu",
+          "date": "2026-09-26",
+          "rank": 20,
+          "title": "Simple meal-prep notes, not a challenge series",
           "status": "simulated",
           "image": "/assets/trends/evidence-03-footwear.png"
         }
       ],
+      "platformShare": {
+        "Weibo": 20,
+        "Douyin": 17,
+        "Bilibili": 14,
+        "Zhihu": 29,
+        "Other": 20
+      },
       "sources": [
         "Demo fixture trend_demo_2026_09_10"
       ],
@@ -220,28 +260,38 @@
         {
           "source": "Demo/Douyin",
           "platform": "Douyin",
-          "date": "2026-09-10",
-          "title": "Morning running challenges drive discussion",
+          "date": "2026-09-29",
+          "rank": 12,
+          "title": "City-edge walks replace hard-trail headlines",
           "status": "simulated",
           "image": "/assets/trends/evidence-01-running.png"
         },
         {
-          "source": "Demo/Weibo",
-          "platform": "Weibo",
-          "date": "2026-09-09",
-          "title": "Training routines shift toward everyday consistency",
-          "status": "simulated",
-          "image": "/assets/trends/evidence-02-training.png"
-        },
-        {
           "source": "Demo/Bilibili",
           "platform": "Bilibili",
-          "date": "2026-09-08",
-          "title": "Lightweight gear gains attention across fitness content",
+          "date": "2026-09-28",
+          "rank": 15,
+          "title": "Light packing lists for a two-day trip",
           "status": "simulated",
           "image": "/assets/trends/evidence-03-footwear.png"
+        },
+        {
+          "source": "Demo/Xiaohongshu",
+          "platform": "Xiaohongshu",
+          "date": "2026-09-27",
+          "rank": 22,
+          "title": "Park routes, not summit attempts",
+          "status": "simulated",
+          "image": "/assets/trends/evidence-02-training.png"
         }
       ],
+      "platformShare": {
+        "Weibo": 15,
+        "Douyin": 38,
+        "Bilibili": 22,
+        "Zhihu": 6,
+        "Other": 19
+      },
       "sources": [
         "Demo fixture trend_demo_2026_09_10"
       ],
@@ -3629,12 +3679,12 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-09-19T19:51:29+08:00",
-    "source_mtime": "2026-09-19T19:51:24+08:00",
-    "today": "2026-09-19",
-    "total_items": 14635,
-    "today_items": 704,
-    "server_time": "2026-09-19T19:51:29+08:00",
+    "generated_at": "2026-12-20T01:54:19+08:00",
+    "source_mtime": "2026-12-20T01:54:12+08:00",
+    "today": "2026-12-20",
+    "total_items": 59804,
+    "today_items": 0,
+    "server_time": "2026-12-20T01:54:19+08:00",
     "live": false,
     "dataMode": "demo",
     "trendMode": "demo",
@@ -3642,7 +3692,7 @@
     "candidateDatasetVersionId": "candidate_fixture_cn_v1@1.1.0",
     "trendSnapshotId": "trend_demo_2026_09_10",
     "demoDisclaimer": "All people, biographies, commercial details, campaign cases and metrics in this file are fictional and simulated for product demonstration only.",
-    "trendUpdatedAt": "2026-09-10T09:42:00+08:00",
+    "trendUpdatedAt": "2026-09-29T16:00:00+08:00",
     "public": true
   },
   "demo": {
@@ -5992,10 +6042,10 @@
     "trendSnapshot": {
       "snapshotId": "trend_demo_2026_09_10",
       "mode": "demo",
-      "periodStart": "2026-09-04T00:00:00+08:00",
-      "periodEnd": "2026-09-10T09:42:00+08:00",
+      "periodStart": "2026-09-23T00:00:00+08:00",
+      "periodEnd": "2026-09-29T16:00:00+08:00",
       "timezone": "Asia/Shanghai",
-      "updatedAt": "2026-09-10T09:42:00+08:00",
+      "updatedAt": "2026-09-29T16:00:00+08:00",
       "status": "demo_snapshot",
       "disclaimer": "Fixed simulated trend snapshot for offline demonstration. It is not live market data.",
       "signals": [
@@ -6023,7 +6073,36 @@
             "Bilibili": 18,
             "Zhihu": 14,
             "Other": 12
-          }
+          },
+          "evidence": [
+            {
+              "id": "trend_evidence_sports_1",
+              "headline": "Weekday dawn-run clips stay on the fitness chart",
+              "platform": "Douyin",
+              "date": "2026-09-29",
+              "rank": 3,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-01-running.png"
+            },
+            {
+              "id": "trend_evidence_sports_2",
+              "headline": "Training diaries pick up after commute clips",
+              "platform": "Weibo",
+              "date": "2026-09-28",
+              "rank": 6,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-02-training.png"
+            },
+            {
+              "id": "trend_evidence_sports_3",
+              "headline": "Lightweight shoes get long-form form checks",
+              "platform": "Bilibili",
+              "date": "2026-09-27",
+              "rank": 9,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-03-footwear.png"
+            }
+          ]
         },
         {
           "id": "signal_technology",
@@ -6042,6 +6121,42 @@
             58,
             63,
             68
+          ],
+          "platformShare": {
+            "Weibo": 18,
+            "Douyin": 22,
+            "Bilibili": 28,
+            "Zhihu": 21,
+            "Other": 11
+          },
+          "evidence": [
+            {
+              "id": "trend_evidence_tech_1",
+              "headline": "Earbud latency tests get a long review thread",
+              "platform": "Bilibili",
+              "date": "2026-09-29",
+              "rank": 5,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-03-footwear.png"
+            },
+            {
+              "id": "trend_evidence_tech_2",
+              "headline": "What counts as an everyday wearable, not a spec sheet",
+              "platform": "Zhihu",
+              "date": "2026-09-28",
+              "rank": 8,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-02-training.png"
+            },
+            {
+              "id": "trend_evidence_tech_3",
+              "headline": "Desk-setup clips put compact audio back on the chart",
+              "platform": "Douyin",
+              "date": "2026-09-27",
+              "rank": 11,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-01-running.png"
+            }
           ]
         },
         {
@@ -6061,6 +6176,42 @@
             62,
             61,
             61
+          ],
+          "platformShare": {
+            "Weibo": 26,
+            "Douyin": 31,
+            "Bilibili": 15,
+            "Zhihu": 9,
+            "Other": 19
+          },
+          "evidence": [
+            {
+              "id": "trend_evidence_energy_1",
+              "headline": "After-work training clips hold a steady slot",
+              "platform": "Douyin",
+              "date": "2026-09-29",
+              "rank": 8,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-02-training.png"
+            },
+            {
+              "id": "trend_evidence_energy_2",
+              "headline": "Commute playlists get tagged as everyday energy",
+              "platform": "Weibo",
+              "date": "2026-09-28",
+              "rank": 14,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-01-running.png"
+            },
+            {
+              "id": "trend_evidence_energy_3",
+              "headline": "Short recovery breaks show up beside workout posts",
+              "platform": "Xiaohongshu",
+              "date": "2026-09-27",
+              "rank": 18,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-03-footwear.png"
+            }
           ]
         },
         {
@@ -6080,6 +6231,42 @@
             54,
             56,
             58
+          ],
+          "platformShare": {
+            "Weibo": 20,
+            "Douyin": 17,
+            "Bilibili": 14,
+            "Zhihu": 29,
+            "Other": 20
+          },
+          "evidence": [
+            {
+              "id": "trend_evidence_health_1",
+              "headline": "Sleep and recovery questions outnumber gadget posts",
+              "platform": "Zhihu",
+              "date": "2026-09-29",
+              "rank": 11,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-02-training.png"
+            },
+            {
+              "id": "trend_evidence_health_2",
+              "headline": "Weekday stretching routines stay on the health list",
+              "platform": "Weibo",
+              "date": "2026-09-28",
+              "rank": 16,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-01-running.png"
+            },
+            {
+              "id": "trend_evidence_health_3",
+              "headline": "Simple meal-prep notes, not a challenge series",
+              "platform": "Xiaohongshu",
+              "date": "2026-09-26",
+              "rank": 20,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-03-footwear.png"
+            }
           ]
         },
         {
@@ -6099,30 +6286,43 @@
             61,
             62,
             61
+          ],
+          "platformShare": {
+            "Weibo": 15,
+            "Douyin": 38,
+            "Bilibili": 22,
+            "Zhihu": 6,
+            "Other": 19
+          },
+          "evidence": [
+            {
+              "id": "trend_evidence_outdoor_1",
+              "headline": "City-edge walks replace hard-trail headlines",
+              "platform": "Douyin",
+              "date": "2026-09-29",
+              "rank": 12,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-01-running.png"
+            },
+            {
+              "id": "trend_evidence_outdoor_2",
+              "headline": "Light packing lists for a two-day trip",
+              "platform": "Bilibili",
+              "date": "2026-09-28",
+              "rank": 15,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-03-footwear.png"
+            },
+            {
+              "id": "trend_evidence_outdoor_3",
+              "headline": "Park routes, not summit attempts",
+              "platform": "Xiaohongshu",
+              "date": "2026-09-27",
+              "rank": 22,
+              "status": "simulated",
+              "image": "/assets/trends/evidence-02-training.png"
+            }
           ]
-        }
-      ],
-      "evidence": [
-        {
-          "id": "trend_evidence_001",
-          "headline": "Morning running challenges drive discussion",
-          "platform": "Douyin",
-          "date": "2026-09-10",
-          "status": "simulated"
-        },
-        {
-          "id": "trend_evidence_002",
-          "headline": "Training routines shift toward everyday consistency",
-          "platform": "Weibo",
-          "date": "2026-09-09",
-          "status": "simulated"
-        },
-        {
-          "id": "trend_evidence_003",
-          "headline": "Lightweight gear gains attention across fitness content",
-          "platform": "Bilibili",
-          "date": "2026-09-08",
-          "status": "simulated"
         }
       ]
     },
